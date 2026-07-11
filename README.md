@@ -81,7 +81,10 @@ Currently based in **Germany 🇩🇪**, I combine deep technical expertise with
 - 🎯 **60% boost** in landing page conversion rate via KPI redefinition
 
 ---
+## 🎓 Certifications
 
+- AI-Powered Data Dashboard & Insights App — Mayerfeld Consulting, June 2026
+  
 ## 📊 GitHub Stats
 
 <div align="center">
