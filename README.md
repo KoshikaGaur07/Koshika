@@ -6,14 +6,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Koshika%20Gaur&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AWS%20Data%20Engineer%20%7C%20ML%20%7C%20Cloud%20%7C%20Analytics&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 
 <!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+actionable+insight+%F0%9F%93%8A;Building+pipelines+that+scale+%E2%9A%99%EF%B8%8F;From+IoT+sensors+to+cloud+dashboards+%E2%98%81%EF%B8%8F;3%2B+years+across+ETL%2C+ML+%26+BI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+actionable+insight+%F0%9F%93%8A;Building+pipelines+that+scale+%E2%9A%99%EF%B8%8F;AWS+Certified+Data+Engineer+%E2%98%81%EF%B8%8F;4%2B+years+across+ETL%2C+ML+%26+BI)](https://git.io/typing-svg)
 </div>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a **Data  & Analytics Engineer** with 4+ years of experience building data pipelines, ML workflows, and BI dashboards across industries — from precision livestock farming (IoT) to packaging & marketing analytics.
+I'm a **Data & Analytics Engineer** with 4+ years of experience building data pipelines, ML workflows, and BI dashboards across industries — from precision livestock farming (IoT) to packaging & marketing analytics.
 
 Currently based in **Germany 🇩🇪**, I combine deep technical expertise with strong stakeholder communication skills — bridging the gap between raw data and business decisions.
 
@@ -28,10 +28,12 @@ Currently based in **Germany 🇩🇪**, I combine deep technical expertise with
 ## 🛠️ Tech Stack
 
 ### 🐍 Languages & Data Processing
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
 ### ☁️ Cloud & Infrastructure
 ![Azure](https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -59,6 +61,11 @@ Currently based in **Germany 🇩🇪**, I combine deep technical expertise with
 
 ## 🚀 Featured Projects
 
+### 🤖 Agentic AI Tender Extraction — Envirojunction(Excel Green Enviro Care)
+> LangGraph agent (Firecrawl + Gemini) that extracts structured data from differently structured tender websites
+- 🔁 Replaces per-site scrapers with one adaptable pipeline
+- ⚙️ Works alongside 5 integrated APIs in a Medallion architecture; Lambda triggers migrated to Airflow DAGs (**35% fewer pipeline failures**)
+
 ### 🐄 IoT Data Pipeline — Cattle Farm Optimization *(Master's Thesis)*
 > Scalable multi-format pipeline (IoT · CSV · XML · JSON · Parquet) with PySpark optimization and custom search algorithms
 - ⚡ **70% runtime reduction** via PySpark optimization & data skew handling
@@ -83,6 +90,7 @@ Currently based in **Germany 🇩🇪**, I combine deep technical expertise with
 ---
 ## 🎓 Certifications
 
+- **AWS Certified Data Engineer – Associate** — Amazon Web Services, [November 2026] · [Verify badge](https://www.credly.com/users/koshika-gaur)
 - AI-Powered Data Dashboard & Insights App — Mayerfeld Consulting, June 2026
   
 ## 📊 GitHub Stats
